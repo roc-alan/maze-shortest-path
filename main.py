@@ -8,7 +8,8 @@ Bidirectional BFS over the raw bytes: the grid is padded with a
 wall border so neighbour checks need no bounds tests, visited is
 a bytearray stamped per side, and frontiers are plain lists of
 flat indices. Both sides expand level by level, always the
-smaller frontier, and meet in the middle.
+smaller frontier, and meet in the middle. Unreachable mazes
+print -1.
 """
 
 import os
